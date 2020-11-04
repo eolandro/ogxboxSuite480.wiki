@@ -1,0 +1,4 @@
+_Boring spanish_
+
+Por lo que entiendo de la og xbox el color que otorga la gpu es tipo VGA, o al menos eso parece,  el cual pasa al video encoder CX25870/871 segun la datasheet soporta como entrada 15/16/24-bit RGB multiplexed or nonmultiplexed o en su defecto 16-bit 4:2:2 and 24-bit 4:4:4 YCrCb multiplexed or nonmultiplexeddudo que sea YCrCb, tiene mas sentido que sea RGB 24 en formato VGA es decir con Hsync y VSync separado.
+Sin embargo la misma datasheet nos dice que para el uso de YPrPb deberia usar 100/0/100/0 Color Bars y que ademas en E.10 Color Space Conversion Functionality to Support Analog RGB or YP B P R Component Video Outputs, que ese chip no tiene la capacidad de convertir a YP B P R  desde YCrCb
